@@ -7,19 +7,17 @@
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
 <body class="bg-gray-100">
-    <nav class="bg-blue-900 text-white p-4 flex justify-between">
-        <div class="text-lg font-bold">KosKu</div>
+    <nav class="bg-[#0046FF] text-white p-4 flex justify-between">
+        <a href="{{ route('dashboard') }}" class="text-lg font-bold">KosKu</a>
         <div>
-            <a href="{{ route('dashboard') }}" class="px-3 hover:underline">Dashboard</a>
-            <a href="{{ route('kamar.index') }}" class="px-3 hover:underline">Kelola Kamar</a>
             <form action="{{ route('logout') }}" method="POST" class="inline">
                 @csrf
-                <button type="submit" class="bg-red-500 px-3 py-1 rounded hover:bg-red-600">Logout</button>
+                <button type="submit" class="bg-red-500 px-3 py-1 rounded-full hover:bg-red-600">Logout</button>
             </form>
         </div>
     </nav>
 
-    <div class="container mx-auto mt-6">
+    <div>
         @yield('content')
     </div>
 </body>

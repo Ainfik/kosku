@@ -1,7 +1,8 @@
 @extends('layouts.app')
 
 @section('content')
-<div class="container mx-auto px-4">
+<div class="bg-[#001BB7] min-h-screen">
+<div class="container mx-auto pt-6 px-4">
     <!-- Baris Tombol + Pencarian -->
     <div class="flex flex-col md:flex-row justify-between items-center mb-6 gap-4">
         <!-- Form Pencarian -->
@@ -34,7 +35,7 @@
             </div>
             <div class="p-4">
                 <p class="text-gray-500 text-sm mb-1">
-                    {{ $kamar->alamat }}
+                    {{ $kamar->nama_kamar }}
                 </p>
 
                 <div class="flex flex-wrap gap-2 my-2">
@@ -67,6 +68,7 @@
         <p class="text-gray-500">Tidak ada data kamar.</p>
         @endforelse
     </div>
+</div>
 </div>
 
 <!-- Font Awesome -->
